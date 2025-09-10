@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "pink-illustrative-book-cover-kindle-book-cov-design-template-ca16d15008d7ebfb41f79062e4d9da13_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

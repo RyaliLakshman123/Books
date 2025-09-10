@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "grunge-kung-fu-kindle-book-covers-design-template-5209229c39bbb3ee673e2ee184420148_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

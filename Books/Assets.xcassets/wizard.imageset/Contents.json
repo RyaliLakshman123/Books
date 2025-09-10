@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "black-modern-&-minimal-brown-and-blue-wizard-design-template-68eff844f23fb75e0cef918b0de7ff34_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

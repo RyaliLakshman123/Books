@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "kindle-sci-fi-book-cover-design-template-e41e1872755d9e2f07ce7f95323251e7_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

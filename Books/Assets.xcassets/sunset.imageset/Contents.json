@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "kindle-apocalypse-thriller-book-cover-design-template-d127af6e34aa44f0c970f8eddadc86ae_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

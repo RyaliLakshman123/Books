@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "black-3d-spartan-kindle-book-covers-design-template-563c4d47e1a307f25227a798c6388f2c_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

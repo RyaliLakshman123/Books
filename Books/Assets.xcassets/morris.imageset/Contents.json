@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "sci-fi-fantasy-kindle-novel-cover-design-template-2ca3ea73938d43cf5f9f32e2f3cb05da_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

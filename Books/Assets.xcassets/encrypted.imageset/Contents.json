@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "modern-&-minimal-encrypted-soul-wattpad-kind-design-template-41b19b6755dc353c08843d060ced30a1_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

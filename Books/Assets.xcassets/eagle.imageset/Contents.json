@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "fantasy-creative-artistic-book-cover-design-t-template-ac87db2b1f6f1d9a2deaeacae59c6e2b_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

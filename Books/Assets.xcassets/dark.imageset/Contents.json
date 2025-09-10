@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "book-cover-design-template-68eb1eea85bb28a321f4deb98ae2e487_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

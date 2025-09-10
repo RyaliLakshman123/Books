@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "fantasy,-space,-war,-book-cover,-fiction-(3)-design-template-baa969a2a73fea07700cd239495a3715_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

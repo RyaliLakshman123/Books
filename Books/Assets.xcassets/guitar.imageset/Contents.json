@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "fire-up-guitar-kindle-music-book-cover-design-template-6c814f427134b425049718fbea5169f1_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

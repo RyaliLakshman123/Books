@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "fantasy-book-covers-design-template-7ebadd0420ed43488d8453fbc14a7f6a_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

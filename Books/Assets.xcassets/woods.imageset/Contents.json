@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "book-cover-mistery,dark,ghost,criminal-design-template-b0e50238532ce2370296bdaecd95bfd9_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

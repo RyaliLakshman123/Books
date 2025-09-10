@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "environment-book-cover-design-template-18bfa6d4f51ff49c73768982cba53a3e_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

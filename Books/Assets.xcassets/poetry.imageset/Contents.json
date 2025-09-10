@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "poetry-slam-spoken-word-night-event-promotion-design-template-4cbfebf0e3119558f9273c6379d88fc6_screen.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
